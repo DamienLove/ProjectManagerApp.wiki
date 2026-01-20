@@ -9,9 +9,9 @@ The system consists of three decoupled components communicating over a secure RE
 3.  **[[IDE Plugin]]**: The integration for Android Studio/IntelliJ.
 
 ## 📖 Documentation Pages
-- **[[Installation Guide]]**: Get up and running in minutes.
-- **[[Android Client Guide]]**: Details on mobile usage and Firebase sync.
-- **[[IDE Plugin Guide]]**: How to use the Android Studio integration.
-- **[[Remote Agent Deep Dive]]**: Understanding the project lifecycle and `omni.json`.
-- **[[Terminal and CLI]]**: Mastering the remote terminal and stdin.
-- **[[Security Best Practices]]**: Keeping your workstation safe.
+- **[[Installation Guide]]**
+- **[[Android Client Guide]]**
+- **[[IDE Plugin Guide]]**
+- **[[Remote Agent Deep Dive]]**
+- **[[Terminal and CLI]]**
+- **[[Security Best Practices]]**
