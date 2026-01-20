@@ -2,10 +2,11 @@
 
 ## 📥 Direct Downloads (V2 Alpha)
 
-- **Android App**: [OmniProjectRemote.APK](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniProjectRemote.APK)
+- **Android App**: [OmniProjectRemote.apk](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniProjectRemote.apk)
 - **Remote Agent Installer**: [OmniRemoteAgentSetup.exe](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniRemoteAgentSetup.exe)
 - **Remote Agent Portable**: [OmniRemoteAgentPortable.exe](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniRemoteAgentPortable.exe)
-- **IDE Plugin**: [AndroidStudioPlugin.ZIP](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/AndroidStudioPlugin.ZIP)
+- **Remote Agent Standalone**: [OmniRemoteAgent.exe](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniRemoteAgent.exe)
+- **IDE Plugin**: [AndroidStudioPlugin.zip](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/AndroidStudioPlugin.zip)
 - **Config Template**: [secrets.env.template](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/secrets.env.template)
 
 ---
@@ -28,7 +29,7 @@ The Remote Agent is the core of the system. It needs to be running on the comput
 ---
 
 ## 2. Android App
-1. Download [OmniProjectRemote.APK](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniProjectRemote.APK).
+1. Download [OmniProjectRemote.apk](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniProjectRemote.apk).
 2. Enable "Install from Unknown Sources" on your device if necessary.
 3. Open the APK to install.
 4. Upon launching, navigate to the **Setup** screen.
@@ -37,7 +38,7 @@ The Remote Agent is the core of the system. It needs to be running on the comput
 ---
 
 ## 3. IDE Plugin (Android Studio / IntelliJ)
-1. Download [AndroidStudioPlugin.ZIP](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/AndroidStudioPlugin.ZIP).
+1. Download [AndroidStudioPlugin.zip](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/AndroidStudioPlugin.zip).
 2. In Android Studio, go to `Settings` -> `Plugins`.
 3. Click the gear icon and select `Install Plugin from Disk...`.
 4. Select the downloaded ZIP file and restart the IDE.
