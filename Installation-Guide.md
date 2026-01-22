@@ -1,6 +1,6 @@
-﻿# Installation Guide
+# Installation Guide
 
-## 📥 Direct Downloads (V2 Alpha)
+## ?? Direct Downloads (V2 Alpha)
 
 - **Android App**: [OmniProjectRemote.apk](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniProjectRemote.apk)
 - **Remote Agent Installer**: [OmniRemoteAgentSetup.exe](https://github.com/DamienLove/ProjectManagerApp/releases/download/V2/OmniRemoteAgentSetup.exe)
@@ -33,7 +33,7 @@ The Remote Agent is the core of the system. It needs to be running on the comput
 2. Enable "Install from Unknown Sources" on your device if necessary.
 3. Open the APK to install.
 4. Upon launching, navigate to the **Setup** screen.
-5. Enter your PC's IP address (or Cloudflare Tunnel URL), port, and the access token defined in your `secrets.env`.
+5. Enter your PC's IP address, both the PM Port (default: 8765) and IDE Port (default: 8766), and the access token defined in your `secrets.env`.
 
 ---
 
@@ -42,3 +42,4 @@ The Remote Agent is the core of the system. It needs to be running on the comput
 2. In Android Studio, go to `Settings` -> `Plugins`.
 3. Click the gear icon and select `Install Plugin from Disk...`.
 4. Select the downloaded ZIP file and restart the IDE.
+
